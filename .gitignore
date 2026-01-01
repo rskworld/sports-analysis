@@ -1,0 +1,44 @@
+# RSK World
+# Founder: Molla Samser
+# Designer & Tester: Rima Khatun
+# Email: help@rskworld.in
+# Phone: +91 93305 39277
+# Address: Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147
+# Website: https://rskworld.in/
+
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Dataset files (large files)
+*.zip
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+
+# Build files
+dist/
+build/
+

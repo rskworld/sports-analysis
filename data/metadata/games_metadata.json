@@ -1,0 +1,52 @@
+{
+  "_comment": "RSK World - Founder: Molla Samser, Designer & Tester: Rima Khatun, Email: help@rskworld.in, Phone: +91 93305 39277, Address: Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147, Website: https://rskworld.in/",
+  "dataset_info": {
+    "name": "Sports Analysis Dataset",
+    "version": "1.0.0",
+    "created_date": "2026-01-01",
+    "last_updated": "2026-01-15",
+    "total_games": 2,
+    "total_videos": 2,
+    "total_duration_hours": 3.5
+  },
+  "games": [
+    {
+      "game_id": "game_001",
+      "sport": "Football",
+      "date": "2026-01-15",
+      "venue": "Stadium A",
+      "teams": {
+        "team_a": "Team Red",
+        "team_b": "Team Blue"
+      },
+      "duration_minutes": 90,
+      "video_file": "data/videos/game_001.mp4",
+      "tracking_file": "data/annotations/tracking_001.json",
+      "events_file": "data/annotations/events_001.json",
+      "performance_file": "data/annotations/performance_metrics_001.csv",
+      "resolution": "1920x1080",
+      "fps": 30
+    },
+    {
+      "game_id": "game_002",
+      "sport": "Basketball",
+      "date": "2026-01-20",
+      "venue": "Arena B",
+      "teams": {
+        "team_a": "Lakers",
+        "team_b": "Warriors"
+      },
+      "duration_minutes": 48,
+      "video_file": "data/videos/game_002.mp4",
+      "tracking_file": "data/annotations/tracking_002.json",
+      "events_file": "data/annotations/events_002.json",
+      "performance_file": null,
+      "resolution": "1920x1080",
+      "fps": 30
+    }
+  ],
+  "sports_covered": ["Football", "Basketball", "Tennis", "Cricket"],
+  "annotation_formats": ["JSON", "CSV"],
+  "video_formats": ["MP4", "MOV"]
+}
+

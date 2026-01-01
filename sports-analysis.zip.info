@@ -1,0 +1,19 @@
+<!--
+RSK World
+Founder: Molla Samser
+Designer & Tester: Rima Khatun
+Email: help@rskworld.in
+Phone: +91 93305 39277
+Address: Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147
+Website: https://rskworld.in/
+
+Dataset Archive Information:
+- File: sports-analysis.zip
+- Contents: Video files, annotations, documentation
+- Structure:
+  - videos/ (MP4, MOV files)
+  - annotations/ (JSON, CSV files)
+  - metadata/ (Dataset information)
+- Size: To be determined based on actual dataset
+-->
+

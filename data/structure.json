@@ -1,0 +1,40 @@
+{
+  "_comment": "RSK World - Founder: Molla Samser, Designer & Tester: Rima Khatun, Email: help@rskworld.in, Phone: +91 93305 39277, Address: Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147, Website: https://rskworld.in/",
+  "dataset_structure": {
+    "videos": {
+      "format": ["MP4", "MOV"],
+      "resolution": "1080p/720p",
+      "fps": 30,
+      "description": "Game footage from various sports"
+    },
+    "annotations": {
+      "player_tracking": {
+        "format": "JSON",
+        "fields": ["player_id", "position", "timestamp", "team", "jersey_number"]
+      },
+      "events": {
+        "format": "JSON",
+        "types": ["goal", "foul", "substitution", "timeout", "penalty"],
+        "fields": ["event_type", "timestamp", "player_id", "location", "description"]
+      },
+      "performance_metrics": {
+        "format": "CSV",
+        "fields": ["player_id", "distance_covered", "speed", "acceleration", "heart_rate"]
+      }
+    },
+    "metadata": {
+      "sport_type": ["Football", "Basketball", "Tennis", "Cricket"],
+      "venue": "Various",
+      "date_range": "2020-2026",
+      "total_videos": "100+",
+      "total_duration": "50+ hours"
+    }
+  },
+  "usage_examples": {
+    "opencv_tracking": "Use OpenCV for player detection and tracking",
+    "event_detection": "Train models to detect game events",
+    "performance_analysis": "Analyze player movements and performance metrics",
+    "ai_training": "Use for training sports analytics AI models"
+  }
+}
+

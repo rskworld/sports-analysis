@@ -1,0 +1,119 @@
+{
+  "_comment": "RSK World - Founder: Molla Samser, Designer & Tester: Rima Khatun, Email: help@rskworld.in, Phone: +91 93305 39277, Address: Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147, Website: https://rskworld.in/",
+  "game_id": "game_001",
+  "sport": "Football",
+  "date": "2026-01-15",
+  "venue": "Stadium A",
+  "teams": {
+    "team_a": "Team Red",
+    "team_b": "Team Blue"
+  },
+  "players": [
+    {
+      "player_id": "P001",
+      "team": "Team Red",
+      "jersey_number": 10,
+      "position": {
+        "x": 320,
+        "y": 180
+      },
+      "timestamp": 0.0,
+      "field_position": "midfield"
+    },
+    {
+      "player_id": "P001",
+      "team": "Team Red",
+      "jersey_number": 10,
+      "position": {
+        "x": 340,
+        "y": 200
+      },
+      "timestamp": 0.5,
+      "field_position": "midfield"
+    },
+    {
+      "player_id": "P001",
+      "team": "Team Red",
+      "jersey_number": 10,
+      "position": {
+        "x": 360,
+        "y": 220
+      },
+      "timestamp": 1.0,
+      "field_position": "midfield"
+    },
+    {
+      "player_id": "P002",
+      "team": "Team Red",
+      "jersey_number": 7,
+      "position": {
+        "x": 400,
+        "y": 150
+      },
+      "timestamp": 0.0,
+      "field_position": "forward"
+    },
+    {
+      "player_id": "P002",
+      "team": "Team Red",
+      "jersey_number": 7,
+      "position": {
+        "x": 420,
+        "y": 160
+      },
+      "timestamp": 0.5,
+      "field_position": "forward"
+    },
+    {
+      "player_id": "P003",
+      "team": "Team Blue",
+      "jersey_number": 5,
+      "position": {
+        "x": 500,
+        "y": 300
+      },
+      "timestamp": 0.0,
+      "field_position": "defense"
+    },
+    {
+      "player_id": "P003",
+      "team": "Team Blue",
+      "jersey_number": 5,
+      "position": {
+        "x": 480,
+        "y": 290
+      },
+      "timestamp": 0.5,
+      "field_position": "defense"
+    },
+    {
+      "player_id": "P004",
+      "team": "Team Blue",
+      "jersey_number": 1,
+      "position": {
+        "x": 600,
+        "y": 240
+      },
+      "timestamp": 0.0,
+      "field_position": "goalkeeper"
+    }
+  ],
+  "ball_position": [
+    {
+      "x": 350,
+      "y": 200,
+      "timestamp": 0.0
+    },
+    {
+      "x": 370,
+      "y": 210,
+      "timestamp": 0.5
+    },
+    {
+      "x": 390,
+      "y": 220,
+      "timestamp": 1.0
+    }
+  ]
+}
+

@@ -1,0 +1,82 @@
+{
+  "_comment": "RSK World - Founder: Molla Samser, Designer & Tester: Rima Khatun, Email: help@rskworld.in, Phone: +91 93305 39277, Address: Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147, Website: https://rskworld.in/",
+  "game_id": "game_001",
+  "sport": "Football",
+  "date": "2026-01-15",
+  "events": [
+    {
+      "event_id": "E001",
+      "event_type": "goal",
+      "timestamp": 125.5,
+      "player_id": "P002",
+      "team": "Team Red",
+      "location": {
+        "x": 750,
+        "y": 240
+      },
+      "description": "Goal scored by P002 from outside the box",
+      "video_timestamp": "00:02:05"
+    },
+    {
+      "event_id": "E002",
+      "event_type": "foul",
+      "timestamp": 245.2,
+      "player_id": "P003",
+      "team": "Team Blue",
+      "location": {
+        "x": 450,
+        "y": 280
+      },
+      "description": "Foul committed by P003 on P001",
+      "video_timestamp": "00:04:05"
+    },
+    {
+      "event_id": "E003",
+      "event_type": "substitution",
+      "timestamp": 1800.0,
+      "player_id": "P001",
+      "team": "Team Red",
+      "location": {
+        "x": 0,
+        "y": 240
+      },
+      "description": "P001 substituted by P005",
+      "video_timestamp": "00:30:00"
+    },
+    {
+      "event_id": "E004",
+      "event_type": "penalty",
+      "timestamp": 2100.5,
+      "player_id": "P002",
+      "team": "Team Red",
+      "location": {
+        "x": 750,
+        "y": 240
+      },
+      "description": "Penalty awarded to Team Red",
+      "video_timestamp": "00:35:00"
+    },
+    {
+      "event_id": "E005",
+      "event_type": "timeout",
+      "timestamp": 2700.0,
+      "player_id": null,
+      "team": "Team Blue",
+      "location": {
+        "x": 0,
+        "y": 0
+      },
+      "description": "Timeout called by Team Blue",
+      "video_timestamp": "00:45:00"
+    }
+  ],
+  "summary": {
+    "total_events": 5,
+    "goals": 1,
+    "fouls": 1,
+    "substitutions": 1,
+    "penalties": 1,
+    "timeouts": 1
+  }
+}
+

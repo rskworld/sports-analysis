@@ -1,0 +1,35 @@
+{
+  "_comment": "RSK World - Founder: Molla Samser, Designer & Tester: Rima Khatun, Email: help@rskworld.in, Phone: +91 93305 39277, Address: Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147, Website: https://rskworld.in/",
+  "project": {
+    "id": 29,
+    "title": "Sports Analysis Dataset",
+    "category": "Video Data",
+    "description": "Sports video dataset with game footage, player tracking, and event annotations for sports analytics and performance analysis.",
+    "full_description": "This dataset contains sports video footage with player tracking, game events, and performance annotations. Perfect for sports analytics, player tracking, event detection, and performance analysis applications.",
+    "technologies": ["MP4", "MOV", "OpenCV", "Tracking", "Video Analysis"],
+    "difficulty": "Advanced",
+    "source_link": "./sports-analysis/sports-analysis.zip",
+    "demo_link": "./sports-analysis/",
+    "features": [
+      "Game footage",
+      "Player tracking",
+      "Event annotations",
+      "Multiple sports",
+      "Ready for sports AI"
+    ],
+    "icon": "fas fa-video",
+    "icon_color": "text-secondary",
+    "project_image": "./sports-analysis/sports-analysis.png",
+    "project_image_alt": "Sports Analysis Dataset - rskworld.in"
+  },
+  "contact": {
+    "company": "RSK World",
+    "founder": "Molla Samser",
+    "designer": "Rima Khatun",
+    "email": "help@rskworld.in",
+    "phone": "+91 93305 39277",
+    "address": "Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147",
+    "website": "https://rskworld.in/"
+  }
+}
+

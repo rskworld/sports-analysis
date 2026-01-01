@@ -1,0 +1,69 @@
+/*
+RSK World
+Founder: Molla Samser
+Designer & Tester: Rima Khatun
+Email: help@rskworld.in
+Phone: +91 93305 39277
+Address: Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147
+Website: https://rskworld.in/
+*/
+
+.result-item {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.2s;
+}
+
+.result-item:hover {
+    background-color: #f8f9fa;
+}
+
+.result-item:last-child {
+    border-bottom: none;
+}
+
+.result-badge {
+    font-size: 0.75rem;
+    padding: 4px 8px;
+}
+
+.quick-stat-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.quick-stat-item:last-child {
+    border-bottom: none;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.stat-value {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #0d6efd;
+}
+
+.event-card {
+    background: #f8f9fa;
+    border-left: 4px solid #0d6efd;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.event-card.goal {
+    border-left-color: #28a745;
+}
+
+.event-card.foul {
+    border-left-color: #dc3545;
+}
+
+.event-card.penalty {
+    border-left-color: #ffc107;
+}
+

@@ -1,0 +1,70 @@
+{
+  "_comment": "RSK World - Founder: Molla Samser, Designer & Tester: Rima Khatun, Email: help@rskworld.in, Phone: +91 93305 39277, Address: Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147, Website: https://rskworld.in/",
+  "game_id": "game_002",
+  "sport": "Basketball",
+  "date": "2026-01-20",
+  "venue": "Arena B",
+  "teams": {
+    "team_a": "Lakers",
+    "team_b": "Warriors"
+  },
+  "players": [
+    {
+      "player_id": "B001",
+      "team": "Lakers",
+      "jersey_number": 23,
+      "position": {
+        "x": 250,
+        "y": 150
+      },
+      "timestamp": 0.0,
+      "court_position": "point_guard"
+    },
+    {
+      "player_id": "B001",
+      "team": "Lakers",
+      "jersey_number": 23,
+      "position": {
+        "x": 270,
+        "y": 170
+      },
+      "timestamp": 0.5,
+      "court_position": "point_guard"
+    },
+    {
+      "player_id": "B002",
+      "team": "Lakers",
+      "jersey_number": 6,
+      "position": {
+        "x": 300,
+        "y": 200
+      },
+      "timestamp": 0.0,
+      "court_position": "center"
+    },
+    {
+      "player_id": "B003",
+      "team": "Warriors",
+      "jersey_number": 30,
+      "position": {
+        "x": 450,
+        "y": 250
+      },
+      "timestamp": 0.0,
+      "court_position": "shooting_guard"
+    }
+  ],
+  "ball_position": [
+    {
+      "x": 280,
+      "y": 180,
+      "timestamp": 0.0
+    },
+    {
+      "x": 290,
+      "y": 190,
+      "timestamp": 0.5
+    }
+  ]
+}
+
